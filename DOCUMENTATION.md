@@ -3,6 +3,9 @@
 > **Write once in React Native using design tokens. Compile to 100% semantic, accessible, zero-runtime React & Next.js web code.**
 >
 > Author: **[d-naum](https://www.groooh.com)** &bull; Powered by **[www.groooh.com](https://www.groooh.com)**
+>
+> 🌐 **Live Web Showcase**: [https://react-native-webify-boilerplate.vercel.app/](https://react-native-webify-boilerplate.vercel.app/)  
+> 📦 **Starter Repository**: [https://github.com/d-naum/react-native-webify-boilerplate](https://github.com/d-naum/react-native-webify-boilerplate)
 
 ---
 
@@ -675,7 +678,7 @@ Comprehensive product tile featuring image carousel, promotional badge, interact
 />
 ```
 
-> 📖 **Full Components & Events Guide**: For deep API signatures, token customization, and item tap event callbacks for all 35+ components, see [docs/COMPONENTS_REFERENCE.md](docs/COMPONENTS_REFERENCE.md).
+> 📖 **Full Components & Events Guide**: For deep API signatures, token customization, and item tap event callbacks for all 35+ components, see [docs/COMPONENTS_REFERENCE.md](file:///f:/Dev/cross-platform-ui/docs/COMPONENTS_REFERENCE.md).
 
 ---
 
