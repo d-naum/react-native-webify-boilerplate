@@ -8,6 +8,26 @@ import { OverlaysFeedbackDemo } from "./generated/OverlaysFeedbackDemo.web";
 import { MediaShowcase } from "./generated/MediaShowcase.web";
 import { EcommerceShowcase } from "./generated/EcommerceShowcase.web";
 import { COMPONENT_METAS, type ComponentMeta } from "./componentSources";
+import { HouseDoorIcon as HouseRegular } from "@groooh/icons/regular/buildings";
+import { HouseDoorIcon as HouseFilled } from "@groooh/icons/filled/buildings";
+import { HouseDoorIcon as HouseLight } from "@groooh/icons/light/buildings";
+import { HouseDoorIcon as HouseDuotone } from "@groooh/icons/duotone/buildings";
+import { HouseDoorIcon as HouseDuotoneLine } from "@groooh/icons/duotone-line/buildings";
+import { HeartIcon as HeartRegular, StarIcon as StarRegular } from "@groooh/icons/regular/support-and-reviews";
+import { HeartIcon as HeartFilled, StarIcon as StarFilled } from "@groooh/icons/filled/support-and-reviews";
+import { HeartIcon as HeartLight, StarIcon as StarLight } from "@groooh/icons/light/support-and-reviews";
+import { HeartIcon as HeartDuotone, StarIcon as StarDuotone } from "@groooh/icons/duotone/support-and-reviews";
+import { HeartIcon as HeartDuotoneLine, StarIcon as StarDuotoneLine } from "@groooh/icons/duotone-line/support-and-reviews";
+import { BellIcon as BellRegular, SearchIcon as SearchRegular } from "@groooh/icons/regular/ui-basics";
+import { BellIcon as BellFilled, SearchIcon as SearchFilled } from "@groooh/icons/filled/ui-basics";
+import { BellIcon as BellLight, SearchIcon as SearchLight } from "@groooh/icons/light/ui-basics";
+import { BellIcon as BellDuotone, SearchIcon as SearchDuotone } from "@groooh/icons/duotone/ui-basics";
+import { BellIcon as BellDuotoneLine, SearchIcon as SearchDuotoneLine } from "@groooh/icons/duotone-line/ui-basics";
+import { ShieldCheckIcon as ShieldRegular } from "@groooh/icons/regular/security";
+import { ShieldCheckIcon as ShieldFilled } from "@groooh/icons/filled/security";
+import { ShieldCheckIcon as ShieldLight } from "@groooh/icons/light/security";
+import { ShieldCheckIcon as ShieldDuotone } from "@groooh/icons/duotone/security";
+import { ShieldCheckIcon as ShieldDuotoneLine } from "@groooh/icons/duotone-line/security";
 
 type TabType = "rendered" | "native" | "compiled";
 
@@ -360,6 +380,99 @@ export function App() {
           );
         })}
       </main>
+
+      {/* Companion Icons Library Section */}
+      <section style={{ marginTop: "32px" }}>
+        <article className="component-card">
+          <div className="card-topbar">
+            <div className="card-title-group">
+              <h2 className="card-title">@groooh/icons</h2>
+              <span className="card-tag-badge">23,035 SVG Components</span>
+              <span className="card-category-badge">4,607 Unique &bull; 5 Styles &bull; 29 Categories</span>
+            </div>
+            <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
+              <code style={{ fontSize: "12px", background: "#f1f5f9", padding: "5px 10px", borderRadius: "6px", color: "#0f172a" }}>
+                npm install @groooh/icons
+              </code>
+              <button
+                className="copy-btn"
+                onClick={() => copyToClipboard("npm install @groooh/icons", "icons-install")}
+              >
+                {copiedId === "icons-install" ? "Copied" : "Copy"}
+              </button>
+            </div>
+          </div>
+
+          <div style={{ padding: "20px 24px", display: "flex", flexDirection: "column", gap: "20px" }}>
+            <p style={{ margin: 0, fontSize: "14px", color: "#475569", lineHeight: 1.6 }}>
+              Universal cross-platform icon library built by{" "}
+              <a href="https://www.groooh.com" target="_blank" rel="noreferrer" style={{ color: "#4f46e5", fontWeight: 600 }}>
+                groooh.com
+              </a>
+              . Automatically resolves to <code>react-native-svg</code> on iOS &amp; Android and native HTML5{" "}
+              <code>&lt;svg&gt;</code> on Web with tree-shakable category imports and duotone support.
+            </p>
+
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: "12px" }}>
+              {[
+                {
+                  style: "regular",
+                  label: "Regular",
+                  icons: [HouseRegular, HeartRegular, StarRegular, BellRegular, SearchRegular, ShieldRegular],
+                },
+                {
+                  style: "filled",
+                  label: "Filled",
+                  icons: [HouseFilled, HeartFilled, StarFilled, BellFilled, SearchFilled, ShieldFilled],
+                },
+                {
+                  style: "light",
+                  label: "Light",
+                  icons: [HouseLight, HeartLight, StarLight, BellLight, SearchLight, ShieldLight],
+                },
+                {
+                  style: "duotone",
+                  label: "Duotone",
+                  icons: [HouseDuotone, HeartDuotone, StarDuotone, BellDuotone, SearchDuotone, ShieldDuotone],
+                },
+                {
+                  style: "duotone-line",
+                  label: "Duotone Line",
+                  icons: [HouseDuotoneLine, HeartDuotoneLine, StarDuotoneLine, BellDuotoneLine, SearchDuotoneLine, ShieldDuotoneLine],
+                },
+              ].map((group) => (
+                <div
+                  key={group.style}
+                  style={{
+                    border: "1px solid #e2e8f0",
+                    borderRadius: "10px",
+                    padding: "14px",
+                    backgroundColor: "#f8fafc",
+                    display: "flex",
+                    flexDirection: "column",
+                    gap: "10px",
+                  }}
+                >
+                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+                    <span style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a" }}>{group.label}</span>
+                    <code style={{ fontSize: "11px", color: "#64748b" }}>/{group.style}</code>
+                  </div>
+                  <div style={{ display: "flex", gap: "12px", alignItems: "center", flexWrap: "wrap" }}>
+                    {group.icons.map((IconComp, idx) => (
+                      <IconComp
+                        key={idx}
+                        size={22}
+                        color="#4f46e5"
+                        {...(group.style.includes("duotone") ? { secondaryColor: "#a5b4fc", secondaryOpacity: 0.45 } : {})}
+                      />
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </article>
+      </section>
 
       {/* Footer */}
       <footer className="footer-section">

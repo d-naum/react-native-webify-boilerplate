@@ -189,7 +189,7 @@ export const MediaShowcase = () => {
             const counter = root?.querySelector(".slider-counter");
             if (counter && total > 0)
                 counter.textContent = (prevIdx + 1) + " / " + total;
-        } /* Interactive Image Slider */
+        }
     }} style={{
         position: "absolute",
         left: "8px",
@@ -231,7 +231,7 @@ export const MediaShowcase = () => {
             const counter = root?.querySelector(".slider-counter");
             if (counter && total > 0)
                 counter.textContent = (nextIdx + 1) + " / " + total;
-        }
+        } /* 2. Drag & Drop File Upload */
     }} style={{
         position: "absolute",
         right: "8px",
@@ -375,8 +375,8 @@ export const MediaShowcase = () => {
         backgroundColor: "#e5e7eb",
         fontWeight: "600",
         color: "#4b5563",
-        width: "56px",
-        height: "56px"
+        width: "72px",
+        height: "72px"
     }}><img src={"https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&auto=format&fit=crop&q=80"} alt="Sarah Connor" style={{
         width: "100%",
         height: "100%",
@@ -396,18 +396,20 @@ export const MediaShowcase = () => {
         justifyContent: "center",
         cursor: "pointer",
         padding: "0",
+        margin: "0",
         boxShadow: "0 1px 3px rgba(0,0,0,0.2)",
         zIndex: "3",
-        boxSizing: "border-box"
+        boxSizing: "border-box",
+        overflow: "hidden"
     }} onClick={e => {
         (handleAvatarUpload)?.();
     }}>
       <input type="file" accept="image/*" style={{ display: "none" }} onChange={e => {
         (handleAvatarUpload)?.();
     }}/>
-      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#ffffff" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ display: "block" }}>
-        <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
-        <circle cx="12" cy="13" r="4"/>
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="#ffffff" style={{ display: "block", margin: "auto" }}>
+        <path d="M12 9a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm0 5.5a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/>
+        <path d="M9 3.5l-1.5 2H4a2.5 2.5 0 0 0-2.5 2.5v10A2.5 2.5 0 0 0 4 20.5h16a2.5 2.5 0 0 0 2.5-2.5v-10A2.5 2.5 0 0 0 20 5.5h-3.5L15 3.5H9zm-5 4h3.9l1.5-2h5.2l1.5 2H20a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z"/>
       </svg>
     </label></div>
                   <div style={{

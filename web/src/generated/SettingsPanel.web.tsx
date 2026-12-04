@@ -61,7 +61,7 @@ export const SettingsPanel = () => {
         gap: "8px"
     }}>
           <div style={{ display: "flex", flexDirection: "column", gap: "6px", width: "100%" }}>
-      <label htmlFor="select-1485" style={{ fontSize: "14px", fontWeight: "600", color: "#374151", display: "block" }}>Module Target Format</label>
+      <label htmlFor="select-1537" style={{ fontSize: "14px", fontWeight: "600", color: "#374151", display: "block" }}>Module Target Format</label>
       <details className="custom-select-popover" style={{ position: "relative", width: "100%" }}>
         <summary style={{ listStyle: "none", width: "100%", height: "42px", minHeight: "42px", boxSizing: "border-box", borderRadius: "8px", border: "1.5px solid #d1d5db", padding: "10px 14px", fontSize: "14px", fontFamily: "inherit", fontWeight: "500", backgroundColor: "#ffffff", color: "#111827", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "space-between", boxShadow: "0 1px 2px 0 rgba(0, 0, 0, 0.05)", outline: "none", userSelect: "none" }}>
           <span>{([
@@ -111,7 +111,7 @@ export const SettingsPanel = () => {
               </div>);
     })}
         </div>
-        <select id="select-1485" value={bundleFormat || ""} style={{ display: "none" }} onChange={() => { }}>
+        <select id="select-1537" value={bundleFormat || ""} style={{ display: "none" }} onChange={() => { }}>
           {([
         { label: "ES Modules (ESM)", value: "esm" },
         { label: "CommonJS (CJS)", value: "cjs" },
@@ -134,7 +134,7 @@ export const SettingsPanel = () => {
         display: "flex",
         justifyContent: "space-between",
         alignItems: "center"
-    }}><label htmlFor="slider-2356" style={{
+    }}><label htmlFor="slider-2430" style={{
         fontSize: "14px",
         fontWeight: "600",
         color: "#374151"
@@ -145,7 +145,7 @@ export const SettingsPanel = () => {
         backgroundColor: "#eef2ff",
         padding: "2px 8px",
         borderRadius: "9999px"
-    }}>{workerCount}</span></div><input id="slider-2356" type="range" style={{
+    }}>{workerCount}</span></div><input id="slider-2430" type="range" style={{
         width: "100%",
         borderRadius: "9999px",
         backgroundColor: "#e5e7eb",
@@ -171,14 +171,14 @@ export const SettingsPanel = () => {
         display: "flex",
         flexDirection: "column",
         gap: "8px"
-    }}><label htmlFor="otp-2989-0" style={{
+    }}><label htmlFor="otp-3081-0" style={{
         fontSize: "14px",
         fontWeight: "600",
         color: "#374151"
     }}>2FA Confirmation Passcode</label><div style={{
         display: "flex",
         gap: "8px"
-    }}><input id="otp-2989-0" key="0" type="text" inputMode="numeric" maxLength={1} value={otpCode[0] ?? ""} data-otp-index={0} style={{
+    }}><input id="otp-3081-0" key="0" type="text" inputMode="numeric" maxLength={1} value={otpCode[0] ?? ""} data-otp-index={0} style={{
         width: "44px",
         height: "48px",
         textAlign: "center",
@@ -196,8 +196,8 @@ export const SettingsPanel = () => {
         const _val = otpCode || "";
         setOtpCode?.(_val.substring(0, 0) + e.target.value.slice(-1) + _val.substring(1));
         if (e.target.value)
-            document.getElementById("otp-2989-1")?.focus();
-    }}/><input id="otp-2989-1" key="1" type="text" inputMode="numeric" maxLength={1} value={otpCode[1] ?? ""} data-otp-index={1} style={{
+            document.getElementById("otp-3081-1")?.focus();
+    }}/><input id="otp-3081-1" key="1" type="text" inputMode="numeric" maxLength={1} value={otpCode[1] ?? ""} data-otp-index={1} style={{
         width: "44px",
         height: "48px",
         textAlign: "center",
@@ -215,11 +215,11 @@ export const SettingsPanel = () => {
         const _val = otpCode || "";
         setOtpCode?.(_val.substring(0, 1) + e.target.value.slice(-1) + _val.substring(2));
         if (e.target.value)
-            document.getElementById("otp-2989-2")?.focus();
+            document.getElementById("otp-3081-2")?.focus();
     }} onKeyDown={(e: any) => {
         if (e.key === "Backspace" && !(e.target.value))
-            document.getElementById("otp-2989-0")?.focus();
-    }}/><input id="otp-2989-2" key="2" type="text" inputMode="numeric" maxLength={1} value={otpCode[2] ?? ""} data-otp-index={2} style={{
+            document.getElementById("otp-3081-0")?.focus();
+    }}/><input id="otp-3081-2" key="2" type="text" inputMode="numeric" maxLength={1} value={otpCode[2] ?? ""} data-otp-index={2} style={{
         width: "44px",
         height: "48px",
         textAlign: "center",
@@ -237,11 +237,11 @@ export const SettingsPanel = () => {
         const _val = otpCode || "";
         setOtpCode?.(_val.substring(0, 2) + e.target.value.slice(-1) + _val.substring(3));
         if (e.target.value)
-            document.getElementById("otp-2989-3")?.focus();
+            document.getElementById("otp-3081-3")?.focus();
     }} onKeyDown={(e: any) => {
         if (e.key === "Backspace" && !(e.target.value))
-            document.getElementById("otp-2989-1")?.focus();
-    }}/><input id="otp-2989-3" key="3" type="text" inputMode="numeric" maxLength={1} value={otpCode[3] ?? ""} data-otp-index={3} style={{
+            document.getElementById("otp-3081-1")?.focus();
+    }}/><input id="otp-3081-3" key="3" type="text" inputMode="numeric" maxLength={1} value={otpCode[3] ?? ""} data-otp-index={3} style={{
         width: "44px",
         height: "48px",
         textAlign: "center",
@@ -259,11 +259,11 @@ export const SettingsPanel = () => {
         const _val = otpCode || "";
         setOtpCode?.(_val.substring(0, 3) + e.target.value.slice(-1) + _val.substring(4));
         if (e.target.value)
-            document.getElementById("otp-2989-4")?.focus();
+            document.getElementById("otp-3081-4")?.focus();
     }} onKeyDown={(e: any) => {
         if (e.key === "Backspace" && !(e.target.value))
-            document.getElementById("otp-2989-2")?.focus();
-    }}/><input id="otp-2989-4" key="4" type="text" inputMode="numeric" maxLength={1} value={otpCode[4] ?? ""} data-otp-index={4} style={{
+            document.getElementById("otp-3081-2")?.focus();
+    }}/><input id="otp-3081-4" key="4" type="text" inputMode="numeric" maxLength={1} value={otpCode[4] ?? ""} data-otp-index={4} style={{
         width: "44px",
         height: "48px",
         textAlign: "center",
@@ -281,11 +281,11 @@ export const SettingsPanel = () => {
         const _val = otpCode || "";
         setOtpCode?.(_val.substring(0, 4) + e.target.value.slice(-1) + _val.substring(5));
         if (e.target.value)
-            document.getElementById("otp-2989-5")?.focus();
+            document.getElementById("otp-3081-5")?.focus();
     }} onKeyDown={(e: any) => {
         if (e.key === "Backspace" && !(e.target.value))
-            document.getElementById("otp-2989-3")?.focus();
-    }}/><input id="otp-2989-5" key="5" type="text" inputMode="numeric" maxLength={1} value={otpCode[5] ?? ""} data-otp-index={5} style={{
+            document.getElementById("otp-3081-3")?.focus();
+    }}/><input id="otp-3081-5" key="5" type="text" inputMode="numeric" maxLength={1} value={otpCode[5] ?? ""} data-otp-index={5} style={{
         width: "44px",
         height: "48px",
         textAlign: "center",
@@ -304,27 +304,19 @@ export const SettingsPanel = () => {
         setOtpCode?.(_val.substring(0, 5) + e.target.value.slice(-1) + _val.substring(6));
     }} onKeyDown={(e: any) => {
         if (e.key === "Backspace" && !(e.target.value))
-            document.getElementById("otp-2989-4")?.focus();
+            document.getElementById("otp-3081-4")?.focus();
     }}/></div></div>
 
           <div style={{ display: "flex", flexDirection: "column", gap: "6px", width: "100%" }}>
-      <label htmlFor="date-3154" style={{ fontSize: "14px", fontWeight: "600", color: "#374151", display: "block" }}>Scheduled Release Date</label>
+      <label htmlFor="date-3253" style={{ fontSize: "14px", fontWeight: "600", color: "#374151", display: "block" }}>Scheduled Release Date</label>
       <details className="custom-calendar-details" style={{ position: "relative", width: "100%" }} onToggle={e => {
         const details = e.currentTarget;
         if (details.open) {
             const popover = details.querySelector(".calendar-popover-card") as HTMLElement;
-            if (popover) {
-                const mSel = popover.querySelector(".cal-month-sel") as HTMLSelectElement;
-                const ySel = popover.querySelector(".cal-year-sel") as HTMLSelectElement;
-                const dateVal = String(deployDate || "");
-                if (dateVal.includes("-")) {
-                    const parts = dateVal.split("-");
-                    if (parts.length >= 2 && mSel && ySel) {
-                        ySel.value = parts[0];
-                        mSel.value = String(parseInt(parts[1], 10) - 1);
-                        mSel.dispatchEvent(new Event("change", { bubbles: true }));
-                    }
-                }
+            if (popover && (popover as any).__syncCal) {
+                const curY = parseInt(popover.getAttribute("data-year") || "2026", 10);
+                const curM = parseInt(popover.getAttribute("data-month") || "8", 10);
+                (popover as any).__syncCal(curY, curM);
             }
         }
     }}>
@@ -341,7 +333,88 @@ export const SettingsPanel = () => {
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#9ca3af" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}><path d="m6 9 6 6 6-6"/></svg>
         </summary>
 
-        <div className="calendar-popover-card" style={{
+        <div className="calendar-popover-card" data-year="2026" data-month="8" ref={popover => {
+        if (!popover || (popover as any).__syncCal)
+            return;
+        const monthsArr = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+        const sync = (y: number, m: number) => {
+            popover.setAttribute("data-year", String(y));
+            popover.setAttribute("data-month", String(m));
+            const mLabel = popover.querySelector(".cal-month-label");
+            const yLabel = popover.querySelector(".cal-year-label");
+            if (mLabel)
+                mLabel.textContent = monthsArr[m] || "";
+            if (yLabel)
+                yLabel.textContent = String(y);
+            popover.querySelectorAll(".cal-month-opt").forEach((opt: any) => {
+                const isS = parseInt(opt.getAttribute("data-val"), 10) === m;
+                opt.style.backgroundColor = isS ? "#eef2ff" : "transparent";
+                opt.style.color = isS ? "#4f46e5" : "#111827";
+                opt.style.fontWeight = isS ? "600" : "500";
+                const chk = opt.querySelector(".cal-opt-check");
+                if (chk)
+                    chk.style.display = isS ? "inline" : "none";
+            });
+            popover.querySelectorAll(".cal-year-opt").forEach((opt: any) => {
+                const isS = parseInt(opt.getAttribute("data-val"), 10) === y;
+                opt.style.backgroundColor = isS ? "#eef2ff" : "transparent";
+                opt.style.color = isS ? "#4f46e5" : "#111827";
+                opt.style.fontWeight = isS ? "600" : "500";
+                const chk = opt.querySelector(".cal-opt-check");
+                if (chk)
+                    chk.style.display = isS ? "inline" : "none";
+            });
+            const grid = popover.querySelector(".cal-days-grid") as HTMLElement;
+            if (grid) {
+                const daysInMonth = new Date(y, m + 1, 0).getDate();
+                const firstDay = new Date(y, m, 1).getDay();
+                grid.innerHTML = "";
+                for (let i = 0; i < firstDay; i++) {
+                    grid.appendChild(document.createElement("span"));
+                }
+                for (let d = 1; d <= daysInMonth; d++) {
+                    const dayStr = String(d).padStart(2, "0");
+                    const mStr = String(m + 1).padStart(2, "0");
+                    const dateStr = y + "-" + mStr + "-" + dayStr;
+                    const isSelected = String(deployDate || "").endsWith(dayStr) && String(deployDate || "").startsWith(y + "-" + mStr);
+                    const btn = document.createElement("button");
+                    btn.type = "button";
+                    btn.textContent = String(d);
+                    btn.style.cssText = "width: 32px; height: 32px; border-radius: 16px; border: none; padding: 0; line-height: 1; text-align: center; box-sizing: border-box; background-color: " + (isSelected ? "#4f46e5" : "transparent") + "; color: " + (isSelected ? "#ffffff" : "#1f2937") + "; font-weight: " + (isSelected ? "700" : "500") + "; font-size: 13px; cursor: pointer; display: flex; align-items: center; justify-content: center; margin: auto; transition: all 0.15s ease;";
+                    btn.onmouseenter = () => { if (!isSelected) {
+                        btn.style.backgroundColor = "#eef2ff";
+                        btn.style.color = "#4f46e5";
+                    } };
+                    btn.onmouseleave = () => { if (!isSelected) {
+                        btn.style.backgroundColor = "transparent";
+                        btn.style.color = "#1f2937";
+                    } };
+                    btn.onclick = ev => {
+                        ev.stopPropagation();
+                        const details = popover.closest("details");
+                        if (details)
+                            details.removeAttribute("open");
+                        const disp = details?.querySelector(".cal-val-display");
+                        if (disp)
+                            disp.textContent = dateStr;
+                        (setDeployDate)?.(dateStr);
+                    };
+                    grid.appendChild(btn);
+                }
+            }
+        };
+        (popover as any).__syncCal = sync;
+        const initialDate = String(deployDate || "");
+        let initY = 2026, initM = 8;
+        if (initialDate.includes("-")) {
+            const parts = initialDate.split("-");
+            if (parts.length >= 2) {
+                initY = parseInt(parts[0], 10);
+                initM = parseInt(parts[1], 10) - 1;
+            }
+        }
+        sync(initY, initM);
+    }} style={{
         position: "absolute",
         top: "calc(100% + 6px)",
         left: 0,
@@ -359,19 +432,17 @@ export const SettingsPanel = () => {
             <button type="button" aria-label="Previous month" onClick={e => {
         e.stopPropagation();
         const popover = e.currentTarget.closest(".calendar-popover-card") as HTMLElement;
-        const mSel = popover?.querySelector(".cal-month-sel") as HTMLSelectElement;
-        const ySel = popover?.querySelector(".cal-year-sel") as HTMLSelectElement;
-        if (mSel && ySel) {
-            let m = parseInt(mSel.value, 10) - 1;
-            let y = parseInt(ySel.value, 10);
-            if (m < 0) {
-                m = 11;
-                y--;
-                ySel.value = String(y);
-            }
-            mSel.value = String(m);
-            mSel.dispatchEvent(new Event("change", { bubbles: true }));
+        if (!popover)
+            return;
+        const sync = (popover as any).__syncCal;
+        let y = parseInt(popover.getAttribute("data-year") || "2026", 10);
+        let m = parseInt(popover.getAttribute("data-month") || "8", 10) - 1;
+        if (m < 0) {
+            m = 11;
+            y--;
         }
+        if (sync)
+            sync(y, m);
     }} onMouseEnter={e => {
         e.currentTarget.style.backgroundColor = "#e0e7ff";
         e.currentTarget.style.borderColor = "#c7d2fe";
@@ -447,21 +518,21 @@ export const SettingsPanel = () => {
         return (<div key={idx} className="cal-month-opt" data-val={idx} role="option" onClick={e => {
             e.stopPropagation();
             const popover = e.currentTarget.closest(".calendar-popover-card") as HTMLElement;
-            const mSel = popover?.querySelector(".cal-month-sel") as HTMLSelectElement;
             const dd = e.currentTarget.closest("details");
             if (dd)
                 dd.removeAttribute("open");
-            if (mSel) {
-                mSel.value = String(idx);
-                mSel.dispatchEvent(new Event("change", { bubbles: true }));
-            }
+            if (!popover)
+                return;
+            const sync = (popover as any).__syncCal;
+            let y = parseInt(popover.getAttribute("data-year") || "2026", 10);
+            if (sync)
+                sync(y, idx);
         }} onMouseEnter={e => {
             e.currentTarget.style.backgroundColor = "#eef2ff";
             e.currentTarget.style.color = "#4f46e5";
         }} onMouseLeave={e => {
             const popover = e.currentTarget.closest(".calendar-popover-card") as HTMLElement;
-            const mSel = popover?.querySelector(".cal-month-sel") as HTMLSelectElement;
-            const curr = mSel ? parseInt(mSel.value, 10) : 8;
+            const curr = popover ? parseInt(popover.getAttribute("data-month") || "8", 10) : 8;
             const isSel = idx === curr;
             e.currentTarget.style.backgroundColor = isSel ? "#eef2ff" : "transparent";
             e.currentTarget.style.color = isSel ? "#4f46e5" : "#111827";
@@ -545,28 +616,26 @@ export const SettingsPanel = () => {
         padding: "4px",
         boxSizing: "border-box"
     }}>
-                  {[2022, 2023, 2024, 2025, 2026, 2027, 2028, 2029, 2030].map(y => {
+                  {[1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035].map(y => {
         const isSelected = y === 2026;
         return (<div key={y} className="cal-year-opt" data-val={y} role="option" onClick={e => {
             e.stopPropagation();
             const popover = e.currentTarget.closest(".calendar-popover-card") as HTMLElement;
-            const ySel = popover?.querySelector(".cal-year-sel") as HTMLSelectElement;
-            const mSel = popover?.querySelector(".cal-month-sel") as HTMLSelectElement;
             const dd = e.currentTarget.closest("details");
             if (dd)
                 dd.removeAttribute("open");
-            if (ySel) {
-                ySel.value = String(y);
-                if (mSel)
-                    mSel.dispatchEvent(new Event("change", { bubbles: true }));
-            }
+            if (!popover)
+                return;
+            const sync = (popover as any).__syncCal;
+            let m = parseInt(popover.getAttribute("data-month") || "8", 10);
+            if (sync)
+                sync(y, m);
         }} onMouseEnter={e => {
             e.currentTarget.style.backgroundColor = "#eef2ff";
             e.currentTarget.style.color = "#4f46e5";
         }} onMouseLeave={e => {
             const popover = e.currentTarget.closest(".calendar-popover-card") as HTMLElement;
-            const ySel = popover?.querySelector(".cal-year-sel") as HTMLSelectElement;
-            const curr = ySel ? parseInt(ySel.value, 10) : 2026;
+            const curr = popover ? parseInt(popover.getAttribute("data-year") || "2026", 10) : 2026;
             const isSel = y === curr;
             e.currentTarget.style.backgroundColor = isSel ? "#eef2ff" : "transparent";
             e.currentTarget.style.color = isSel ? "#4f46e5" : "#111827";
@@ -592,107 +661,22 @@ export const SettingsPanel = () => {
     })}
                 </div>
               </details>
-
-              
-              <select className="cal-month-sel" defaultValue={8} style={{ display: "none" }} onChange={e => {
-        const popover = e.currentTarget.closest(".calendar-popover-card") as HTMLElement;
-        const mSel = popover?.querySelector(".cal-month-sel") as HTMLSelectElement;
-        const ySel = popover?.querySelector(".cal-year-sel") as HTMLSelectElement;
-        const grid = popover?.querySelector(".cal-days-grid") as HTMLElement;
-        if (!mSel || !ySel || !grid)
-            return;
-        const m = parseInt(mSel.value, 10);
-        const y = parseInt(ySel.value, 10);
-        const mLabel = popover?.querySelector(".cal-month-label");
-        const yLabel = popover?.querySelector(".cal-year-label");
-        if (mLabel)
-            mLabel.textContent = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][m] || "";
-        if (yLabel)
-            yLabel.textContent = String(y);
-        popover?.querySelectorAll(".cal-month-opt").forEach((opt: any) => {
-            const isS = parseInt(opt.getAttribute("data-val"), 10) === m;
-            opt.style.backgroundColor = isS ? "#eef2ff" : "transparent";
-            opt.style.color = isS ? "#4f46e5" : "#111827";
-            opt.style.fontWeight = isS ? "600" : "500";
-            const chk = opt.querySelector(".cal-opt-check");
-            if (chk)
-                chk.style.display = isS ? "inline" : "none";
-        });
-        popover?.querySelectorAll(".cal-year-opt").forEach((opt: any) => {
-            const isS = parseInt(opt.getAttribute("data-val"), 10) === y;
-            opt.style.backgroundColor = isS ? "#eef2ff" : "transparent";
-            opt.style.color = isS ? "#4f46e5" : "#111827";
-            opt.style.fontWeight = isS ? "600" : "500";
-            const chk = opt.querySelector(".cal-opt-check");
-            if (chk)
-                chk.style.display = isS ? "inline" : "none";
-        });
-        const daysInMonth = new Date(y, m + 1, 0).getDate();
-        const firstDay = new Date(y, m, 1).getDay();
-        grid.innerHTML = "";
-        for (let i = 0; i < firstDay; i++) {
-            const span = document.createElement("span");
-            grid.appendChild(span);
-        }
-        for (let d = 1; d <= daysInMonth; d++) {
-            const dayStr = String(d).padStart(2, "0");
-            const mStr = String(m + 1).padStart(2, "0");
-            const dateStr = y + "-" + mStr + "-" + dayStr;
-            const isSelected = String(deployDate || "").endsWith(dayStr) && String(deployDate || "").startsWith(y + "-" + mStr);
-            const btn = document.createElement("button");
-            btn.type = "button";
-            btn.textContent = String(d);
-            btn.style.cssText = "width: 32px; height: 32px; border-radius: 16px; border: none; background-color: " + (isSelected ? "#4f46e5" : "transparent") + "; color: " + (isSelected ? "#ffffff" : "#1f2937") + "; font-weight: " + (isSelected ? "700" : "500") + "; font-size: 13px; cursor: pointer; display: flex; align-items: center; justify-content: center; margin: auto; transition: all 0.15s ease;";
-            btn.onmouseenter = () => { if (!isSelected) {
-                btn.style.backgroundColor = "#eef2ff";
-                btn.style.color = "#4f46e5";
-            } };
-            btn.onmouseleave = () => { if (!isSelected) {
-                btn.style.backgroundColor = "transparent";
-                btn.style.color = "#1f2937";
-            } };
-            btn.onclick = ev => {
-                ev.stopPropagation();
-                const details = popover.closest("details");
-                if (details)
-                    details.removeAttribute("open");
-                const disp = details?.querySelector(".cal-val-display");
-                if (disp)
-                    disp.textContent = dateStr;
-                (setDeployDate)?.(dateStr);
-            };
-            grid.appendChild(btn);
-        }
-    }}>
-                <option key="0" value="0">January</option><option key="1" value="1">February</option><option key="2" value="2">March</option><option key="3" value="3">April</option><option key="4" value="4">May</option><option key="5" value="5">June</option><option key="6" value="6">July</option><option key="7" value="7">August</option><option key="8" value="8">September</option><option key="9" value="9">October</option><option key="10" value="10">November</option><option key="11" value="11">December</option>
-              </select>
-
-              <select className="cal-year-sel" defaultValue={2026} style={{ display: "none" }} onChange={e => {
-        const popover = e.currentTarget.closest(".calendar-popover-card") as HTMLElement;
-        const mSel = popover?.querySelector(".cal-month-sel") as HTMLSelectElement;
-        if (mSel)
-            mSel.dispatchEvent(new Event("change", { bubbles: true }));
-    }}>
-                <option key="2022" value="2022">2022</option><option key="2023" value="2023">2023</option><option key="2024" value="2024">2024</option><option key="2025" value="2025">2025</option><option key="2026" value="2026">2026</option><option key="2027" value="2027">2027</option><option key="2028" value="2028">2028</option><option key="2029" value="2029">2029</option><option key="2030" value="2030">2030</option>
-              </select>
             </div>
 
             <button type="button" aria-label="Next month" onClick={e => {
         e.stopPropagation();
         const popover = e.currentTarget.closest(".calendar-popover-card") as HTMLElement;
-        const mSel = popover?.querySelector(".cal-month-sel") as HTMLSelectElement;
-        const ySel = popover?.querySelector(".cal-year-sel") as HTMLSelectElement;
-        if (mSel && ySel) {
-            let m = parseInt(mSel.value, 10) + 1;
-            let y = parseInt(ySel.value, 10);
-            if (m > 11) {
-                m = 0;
-                y++;
-                ySel.value = String(y);
-            }
-            mSel.value = String(m);
-            mSel.dispatchEvent(new Event("change", { bubbles: true }));
+        if (!popover)
+            return;
+        const sync = (popover as any).__syncCal;
+        let y = parseInt(popover.getAttribute("data-year") || "2026", 10);
+        let m = parseInt(popover.getAttribute("data-month") || "8", 10) + 1;
+        if (m > 11) {
+            m = 0;
+            y++;
         }
+        if (sync)
+            sync(y, m);
     }} onMouseEnter={e => {
         e.currentTarget.style.backgroundColor = "#e0e7ff";
         e.currentTarget.style.borderColor = "#c7d2fe";
@@ -713,56 +697,6 @@ export const SettingsPanel = () => {
 
           
           <div className="cal-days-grid" style={{ display: "grid", gridTemplateColumns: "repeat(7, 1fr)", gap: "4px" }}>
-            
-            <span />
-            <span />
-            {Array.from({ length: 30 }, (_, i) => i + 1).map(day => {
-        const dayStr = String(day).padStart(2, "0");
-        const isSelected = String(deployDate).endsWith(dayStr) || (day === 25 && !deployDate);
-        return (<button key={day} type="button" onClick={e => {
-            e.stopPropagation();
-            const d = e.currentTarget.closest("details");
-            if (d)
-                d.removeAttribute("open");
-            const popover = e.currentTarget.closest(".calendar-popover-card") as HTMLElement;
-            const ySel = popover?.querySelector(".cal-year-sel") as HTMLSelectElement;
-            const mSel = popover?.querySelector(".cal-month-sel") as HTMLSelectElement;
-            const y = ySel ? ySel.value : "2026";
-            const m = mSel ? String(parseInt(mSel.value, 10) + 1).padStart(2, "0") : "09";
-            const dateStr = y + "-" + m + "-" + dayStr;
-            const disp = d?.querySelector(".cal-val-display");
-            if (disp)
-                disp.textContent = dateStr;
-            (setDeployDate)?.(dateStr);
-        }} onMouseEnter={e => {
-            if (!isSelected) {
-                e.currentTarget.style.backgroundColor = "#eef2ff";
-                e.currentTarget.style.color = "#4f46e5";
-            }
-        }} onMouseLeave={e => {
-            if (!isSelected) {
-                e.currentTarget.style.backgroundColor = "transparent";
-                e.currentTarget.style.color = "#1f2937";
-            }
-        }} style={{
-            width: "32px",
-            height: "32px",
-            borderRadius: "16px",
-            border: "none",
-            backgroundColor: isSelected ? "#4f46e5" : "transparent",
-            color: isSelected ? "#ffffff" : "#1f2937",
-            fontWeight: isSelected ? "700" : "500",
-            fontSize: "13px",
-            cursor: "pointer",
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            margin: "auto",
-            transition: "all 0.15s ease",
-        }}>
-                  {day}
-                </button>);
-    })}
           </div>
 
           
@@ -772,10 +706,18 @@ export const SettingsPanel = () => {
         const d = e.currentTarget.closest("details");
         if (d)
             d.removeAttribute("open");
-        const dateStr = "2026-09-24";
+        const popover = d?.querySelector(".calendar-popover-card") as HTMLElement;
+        const today = new Date();
+        const tY = today.getFullYear();
+        const tM = String(today.getMonth() + 1).padStart(2, "0");
+        const tD = String(today.getDate()).padStart(2, "0");
+        const dateStr = tY + "-" + tM + "-" + tD;
         const disp = d?.querySelector(".cal-val-display");
         if (disp)
             disp.textContent = dateStr;
+        if (popover && (popover as any).__syncCal) {
+            (popover as any).__syncCal(tY, today.getMonth());
+        }
         (setDeployDate)?.(dateStr);
     }} style={{ border: "none", background: "none", color: "#4f46e5", fontSize: "12px", fontWeight: "600", cursor: "pointer", padding: "4px 8px" }}>
               Today
@@ -795,7 +737,7 @@ export const SettingsPanel = () => {
             </button>
           </div>
         </div>
-        <input type="date" id="date-3154" value={deployDate || ""} style={{ display: "none" }} onChange={() => { }}/>
+        <input type="date" id="date-3253" value={deployDate || ""} style={{ display: "none" }} onChange={() => { }}/>
       </details>
       
       <span style={{ fontSize: "12px", color: "#6b7280" }}>Automated CI/CD pipeline triggers on this date</span>
