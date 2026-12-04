@@ -13,6 +13,7 @@
   "dependencies": {
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
+    "@groooh/icons": "^0.1.1",
     "@groooh/react-native-webify": "^0.1.2"
   },
   "devDependencies": {
