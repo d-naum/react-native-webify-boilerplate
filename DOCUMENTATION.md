@@ -4,7 +4,7 @@
 >
 > Author: **[d-naum](https://www.groooh.com)** &bull; Powered by **[www.groooh.com](https://www.groooh.com)**
 >
-> 🌐 **Live Web Showcase**: [https://react-native-webify-boilerplate.vercel.app/](https://react-native-webify-boilerplate.vercel.app/)  
+> 🌐 **Live Web Showcase**: [https://whole-cyan-ram-08.hostingersite.com/](https://whole-cyan-ram-08.hostingersite.com/)  
 > 📦 **Starter Repository**: [https://github.com/d-naum/react-native-webify-boilerplate](https://github.com/d-naum/react-native-webify-boilerplate)
 
 ---
