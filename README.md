@@ -4,7 +4,7 @@
 >
 > Powered by **[@groooh/react-native-webify](https://www.npmjs.com/package/@groooh/react-native-webify)** &bull; **[www.groooh.com](https://www.groooh.com)**
 >
-> 🌐 **Live Web Demo**: [https://react-native-webify-boilerplate.vercel.app/](https://react-native-webify-boilerplate.vercel.app/)
+> 🌐 **Live Web Demo**: [https://whole-cyan-ram-08.hostingersite.com/](https://whole-cyan-ram-08.hostingersite.com/)
 
 ---
 
